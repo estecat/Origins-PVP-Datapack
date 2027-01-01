@@ -1,5 +1,6 @@
 # Game
 gamerule fallDamage false
+gamerule disableBlasterFiring true
 
 ## Variables
 # var-game
