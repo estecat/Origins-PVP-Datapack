@@ -43,86 +43,86 @@ execute as @a if score @s options matches 10 run data modify storage slug_arena:
 
 
 # Combat Level
-execute as @a if score @s options matches 11 run SetSlugContainer 352 -45 -45 combat 1
-execute as @a if score @s options matches 11 run SetSlugContainer 352 -46 -45 combat 1
-execute as @a if score @s options matches 11 run SetSlugContainer 353 -45 -46 combat 1
-execute as @a if score @s options matches 11 run SetSlugContainer 353 -46 -46 combat 1
-execute as @a if score @s options matches 11 run SetSlugContainer 354 -45 -45 combat 1
-execute as @a if score @s options matches 11 run SetSlugContainer 354 -46 -45 combat 1
+execute as @a if score @s options matches 11 run SetSlugContainer 352 -45 -106 combat 1
+execute as @a if score @s options matches 11 run SetSlugContainer 352 -46 -106 combat 1
+execute as @a if score @s options matches 11 run SetSlugContainer 353 -45 -107 combat 1
+execute as @a if score @s options matches 11 run SetSlugContainer 353 -46 -107 combat 1
+execute as @a if score @s options matches 11 run SetSlugContainer 354 -45 -106 combat 1
+execute as @a if score @s options matches 11 run SetSlugContainer 354 -46 -106 combat 1
 execute as @a if score @s options matches 11 run tellraw @a {"text": "Slug combat level set to 1!", "color": "yellow"}
 
-execute as @a if score @s options matches 12 run SetSlugContainer 352 -45 -45 combat 5
-execute as @a if score @s options matches 12 run SetSlugContainer 352 -46 -45 combat 5
-execute as @a if score @s options matches 12 run SetSlugContainer 353 -45 -46 combat 5
-execute as @a if score @s options matches 12 run SetSlugContainer 353 -46 -46 combat 5
-execute as @a if score @s options matches 12 run SetSlugContainer 354 -45 -45 combat 5
-execute as @a if score @s options matches 12 run SetSlugContainer 354 -46 -45 combat 5
+execute as @a if score @s options matches 12 run SetSlugContainer 352 -45 -106 combat 5
+execute as @a if score @s options matches 12 run SetSlugContainer 352 -46 -106 combat 5
+execute as @a if score @s options matches 12 run SetSlugContainer 353 -45 -107 combat 5
+execute as @a if score @s options matches 12 run SetSlugContainer 353 -46 -107 combat 5
+execute as @a if score @s options matches 12 run SetSlugContainer 354 -45 -106 combat 5
+execute as @a if score @s options matches 12 run SetSlugContainer 354 -46 -106 combat 5
 execute as @a if score @s options matches 12 run tellraw @a {"text": "Slug combat level set to 5!", "color": "yellow"}
 
-execute as @a if score @s options matches 13 run SetSlugContainer 352 -45 -45 combat 10
-execute as @a if score @s options matches 13 run SetSlugContainer 352 -46 -45 combat 10
-execute as @a if score @s options matches 13 run SetSlugContainer 353 -45 -46 combat 10
-execute as @a if score @s options matches 13 run SetSlugContainer 353 -46 -46 combat 10
-execute as @a if score @s options matches 13 run SetSlugContainer 354 -45 -45 combat 10
-execute as @a if score @s options matches 13 run SetSlugContainer 354 -46 -45 combat 10
+execute as @a if score @s options matches 13 run SetSlugContainer 352 -45 -106 combat 10
+execute as @a if score @s options matches 13 run SetSlugContainer 352 -46 -106 combat 10
+execute as @a if score @s options matches 13 run SetSlugContainer 353 -45 -107 combat 10
+execute as @a if score @s options matches 13 run SetSlugContainer 353 -46 -107 combat 10
+execute as @a if score @s options matches 13 run SetSlugContainer 354 -45 -106 combat 10
+execute as @a if score @s options matches 13 run SetSlugContainer 354 -46 -106 combat 10
 execute as @a if score @s options matches 13 run tellraw @a {"text": "Slug combat level set to 10!", "color": "yellow"}
 
-execute as @a if score @s options matches 14 run SetSlugContainer 352 -45 -45 combat 15
-execute as @a if score @s options matches 14 run SetSlugContainer 352 -46 -45 combat 15
-execute as @a if score @s options matches 14 run SetSlugContainer 353 -45 -46 combat 15
-execute as @a if score @s options matches 14 run SetSlugContainer 353 -46 -46 combat 15
-execute as @a if score @s options matches 14 run SetSlugContainer 354 -45 -45 combat 15
-execute as @a if score @s options matches 14 run SetSlugContainer 354 -46 -45 combat 15
+execute as @a if score @s options matches 14 run SetSlugContainer 352 -45 -106 combat 15
+execute as @a if score @s options matches 14 run SetSlugContainer 352 -46 -106 combat 15
+execute as @a if score @s options matches 14 run SetSlugContainer 353 -45 -107 combat 15
+execute as @a if score @s options matches 14 run SetSlugContainer 353 -46 -107 combat 15
+execute as @a if score @s options matches 14 run SetSlugContainer 354 -45 -106 combat 15
+execute as @a if score @s options matches 14 run SetSlugContainer 354 -46 -106 combat 15
 execute as @a if score @s options matches 14 run tellraw @a {"text": "Slug combat level set to 15!", "color": "yellow"}
 
-execute as @a if score @s options matches 15 run SetSlugContainer 352 -45 -45 combat 20
-execute as @a if score @s options matches 15 run SetSlugContainer 352 -46 -45 combat 20
-execute as @a if score @s options matches 15 run SetSlugContainer 353 -45 -46 combat 20
-execute as @a if score @s options matches 15 run SetSlugContainer 353 -46 -46 combat 20
-execute as @a if score @s options matches 15 run SetSlugContainer 354 -45 -45 combat 20
-execute as @a if score @s options matches 15 run SetSlugContainer 354 -46 -45 combat 20
+execute as @a if score @s options matches 15 run SetSlugContainer 352 -45 -106 combat 20
+execute as @a if score @s options matches 15 run SetSlugContainer 352 -46 -106 combat 20
+execute as @a if score @s options matches 15 run SetSlugContainer 353 -45 -107 combat 20
+execute as @a if score @s options matches 15 run SetSlugContainer 353 -46 -107 combat 20
+execute as @a if score @s options matches 15 run SetSlugContainer 354 -45 -106 combat 20
+execute as @a if score @s options matches 15 run SetSlugContainer 354 -46 -106 combat 20
 execute as @a if score @s options matches 15 run tellraw @a {"text": "Slug combat level set to 20!", "color": "yellow"}
 
 
 # Trust Level
-execute as @a if score @s options matches 16 run SetSlugContainer 352 -45 -45 trust 1
-execute as @a if score @s options matches 16 run SetSlugContainer 352 -46 -45 trust 1
-execute as @a if score @s options matches 16 run SetSlugContainer 353 -45 -46 trust 1
-execute as @a if score @s options matches 16 run SetSlugContainer 353 -46 -46 trust 1
-execute as @a if score @s options matches 16 run SetSlugContainer 354 -45 -45 trust 1
-execute as @a if score @s options matches 16 run SetSlugContainer 354 -46 -45 trust 1
+execute as @a if score @s options matches 16 run SetSlugContainer 352 -45 -106 trust 1
+execute as @a if score @s options matches 16 run SetSlugContainer 352 -46 -106 trust 1
+execute as @a if score @s options matches 16 run SetSlugContainer 353 -45 -107 trust 1
+execute as @a if score @s options matches 16 run SetSlugContainer 353 -46 -107 trust 1
+execute as @a if score @s options matches 16 run SetSlugContainer 354 -45 -106 trust 1
+execute as @a if score @s options matches 16 run SetSlugContainer 354 -46 -106 trust 1
 execute as @a if score @s options matches 16 run tellraw @a {"text": "Slug trust level set to 1!", "color": "yellow"}
 
-execute as @a if score @s options matches 17 run SetSlugContainer 352 -45 -45 trust 5
-execute as @a if score @s options matches 17 run SetSlugContainer 352 -46 -45 trust 5
-execute as @a if score @s options matches 17 run SetSlugContainer 353 -45 -46 trust 5
-execute as @a if score @s options matches 17 run SetSlugContainer 353 -46 -46 trust 5
-execute as @a if score @s options matches 17 run SetSlugContainer 354 -45 -45 trust 5
-execute as @a if score @s options matches 17 run SetSlugContainer 354 -46 -45 trust 5
+execute as @a if score @s options matches 17 run SetSlugContainer 352 -45 -106 trust 5
+execute as @a if score @s options matches 17 run SetSlugContainer 352 -46 -106 trust 5
+execute as @a if score @s options matches 17 run SetSlugContainer 353 -45 -107 trust 5
+execute as @a if score @s options matches 17 run SetSlugContainer 353 -46 -107 trust 5
+execute as @a if score @s options matches 17 run SetSlugContainer 354 -45 -106 trust 5
+execute as @a if score @s options matches 17 run SetSlugContainer 354 -46 -106 trust 5
 execute as @a if score @s options matches 17 run tellraw @a {"text": "Slug trust level set to 5!", "color": "yellow"}
 
-execute as @a if score @s options matches 18 run SetSlugContainer 352 -45 -45 trust 10
-execute as @a if score @s options matches 18 run SetSlugContainer 352 -46 -45 trust 10
-execute as @a if score @s options matches 18 run SetSlugContainer 353 -45 -46 trust 10
-execute as @a if score @s options matches 18 run SetSlugContainer 353 -46 -46 trust 10
-execute as @a if score @s options matches 18 run SetSlugContainer 354 -45 -45 trust 10
-execute as @a if score @s options matches 18 run SetSlugContainer 354 -46 -45 trust 10
+execute as @a if score @s options matches 18 run SetSlugContainer 352 -45 -106 trust 10
+execute as @a if score @s options matches 18 run SetSlugContainer 352 -46 -106 trust 10
+execute as @a if score @s options matches 18 run SetSlugContainer 353 -45 -107 trust 10
+execute as @a if score @s options matches 18 run SetSlugContainer 353 -46 -107 trust 10
+execute as @a if score @s options matches 18 run SetSlugContainer 354 -45 -106 trust 10
+execute as @a if score @s options matches 18 run SetSlugContainer 354 -46 -106 trust 10
 execute as @a if score @s options matches 18 run tellraw @a {"text": "Slug trust level set to 10!", "color": "yellow"}
 
-execute as @a if score @s options matches 19 run SetSlugContainer 352 -45 -45 trust 15
-execute as @a if score @s options matches 19 run SetSlugContainer 352 -46 -45 trust 15
-execute as @a if score @s options matches 19 run SetSlugContainer 353 -45 -46 trust 15
-execute as @a if score @s options matches 19 run SetSlugContainer 353 -46 -46 trust 15
-execute as @a if score @s options matches 19 run SetSlugContainer 354 -45 -45 trust 15
-execute as @a if score @s options matches 19 run SetSlugContainer 354 -46 -45 trust 15
+execute as @a if score @s options matches 19 run SetSlugContainer 352 -45 -106 trust 15
+execute as @a if score @s options matches 19 run SetSlugContainer 352 -46 -106 trust 15
+execute as @a if score @s options matches 19 run SetSlugContainer 353 -45 -107 trust 15
+execute as @a if score @s options matches 19 run SetSlugContainer 353 -46 -107 trust 15
+execute as @a if score @s options matches 19 run SetSlugContainer 354 -45 -106 trust 15
+execute as @a if score @s options matches 19 run SetSlugContainer 354 -46 -106 trust 15
 execute as @a if score @s options matches 19 run tellraw @a {"text": "Slug trust level set to 15!", "color": "yellow"}
 
-execute as @a if score @s options matches 20 run SetSlugContainer 352 -45 -45 trust 20
-execute as @a if score @s options matches 20 run SetSlugContainer 352 -46 -45 trust 20
-execute as @a if score @s options matches 20 run SetSlugContainer 353 -45 -46 trust 20
-execute as @a if score @s options matches 20 run SetSlugContainer 353 -46 -46 trust 20
-execute as @a if score @s options matches 20 run SetSlugContainer 354 -45 -45 trust 20
-execute as @a if score @s options matches 20 run SetSlugContainer 354 -46 -45 trust 20
+execute as @a if score @s options matches 20 run SetSlugContainer 352 -45 -106 trust 20
+execute as @a if score @s options matches 20 run SetSlugContainer 352 -46 -106 trust 20
+execute as @a if score @s options matches 20 run SetSlugContainer 353 -45 -107 trust 20
+execute as @a if score @s options matches 20 run SetSlugContainer 353 -46 -107 trust 20
+execute as @a if score @s options matches 20 run SetSlugContainer 354 -45 -106 trust 20
+execute as @a if score @s options matches 20 run SetSlugContainer 354 -46 -106 trust 20
 execute as @a if score @s options matches 20 run tellraw @a {"text": "Slug trust level set to 20!", "color": "yellow"}
 
 
