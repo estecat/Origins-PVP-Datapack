@@ -22,15 +22,15 @@ setcapsulecolor block 304 110 -32 yellow
 setcapsulecolor block 304 109 -32 yellow
 setcapsulecolor block 305 110 -33 yellow
 setcapsulecolor block 305 109 -33 yellow
-setcapsulecolor block 306 110 -34 yellow
-setcapsulecolor block 306 109 -34 yellow
+setcapsulecolor block 306 110 -32 yellow
+setcapsulecolor block 306 109 -32 yellow
 
 SetSlugContainer 304 110 -32 title pVP
 SetSlugContainer 304 109 -32 title pVP
 SetSlugContainer 305 110 -33 title pVP
 SetSlugContainer 305 109 -33 title pVP
-SetSlugContainer 306 110 -34 title pVP
-SetSlugContainer 306 109 -34 title pVP
+SetSlugContainer 306 110 -32 title pVP
+SetSlugContainer 306 109 -32 title pVP
 
 # red
 clone 351 -47 -108 355 -45 -104 351 108 -68
