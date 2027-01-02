@@ -52,3 +52,9 @@ execute as @a[x=312,y=29,z=-282,distance=..5] if score @s options matches 17 run
 execute as @a[x=312,y=29,z=-282,distance=..5] if score @s options matches 18 run scoreboard players set set-map var-game 8
 execute as @a[x=312,y=29,z=-282,distance=..5] if score @s options matches 19 run scoreboard players set set-map var-game 9
 execute as @a[x=312,y=29,z=-282,distance=..5] if score @s options matches 20 run scoreboard players set set-map var-game 10
+
+# Settings
+execute as @a[x=312,y=29,z=-282,distance=..5] if score @s options matches 21 run gamerule doSlugExhaustion true
+execute as @a[x=312,y=29,z=-282,distance=..5] if score @s options matches 21 run tellraw @a {"text": "Enabled slug exhaustion!", "color": "yellow"}
+execute as @a[x=312,y=29,z=-282,distance=..5] if score @s options matches 22 run gamerule doSlugExhaustion false
+execute as @a[x=312,y=29,z=-282,distance=..5] if score @s options matches 22 run tellraw @a {"text": "Disabled slug exhaustion!", "color": "yellow"}
