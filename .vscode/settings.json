@@ -76,7 +76,8 @@
       "color": "foldercolorizer.color_666666"
     },
     {
-      "folderPath": "Origins-PVP-Datapack\\data\\slug_arena\\functions\\game_off\\execute\\ready\\east\\"
+      "folderPath": "Origins-PVP-Datapack\\data\\slug_arena\\functions\\game_off\\execute\\ready\\east\\",
+      "color": "foldercolorizer.color_666666"
     },
     {
       "folderPath": "Origins-PVP-Datapack\\data\\slug_arena\\functions\\game_off\\execute\\player-tubes\\north.mcfunction\\",
@@ -90,5 +91,14 @@
       "folderPath": "Origins-PVP-Datapack\\data\\slug_arena\\functions\\game_off\\execute\\player-tubes\\west.mcfunction\\",
       "color": "foldercolorizer.color_3366cc"
     }
-  ]
+  ],
+  "files.exclude": {
+    "**/.git": true,
+    "**/.svn": true,
+    "**/.hg": true,
+    "**/.jj": true,
+    "**/.DS_Store": true,
+    "**/Thumbs.db": true
+  },
+  "hide-files.files": []
 }
